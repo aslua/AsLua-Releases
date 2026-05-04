@@ -1,2 +1,2 @@
 # AsLua-Releases
-AsLua的app
+AsLua的应用程序
